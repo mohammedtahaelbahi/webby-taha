@@ -214,19 +214,8 @@ main:focus {
 }
 
 .brand {
-  display: inline-block;
-  font-family: var(--display);
-  font-size: 1.32rem;
-  font-weight: 700;
-  letter-spacing: -0.035em;
-  line-height: 1;
-  color: inherit;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.brand__dot {
-  color: var(--yellow);
+  display: block;
+  width: min(178px, 50vw);
 }
 
 .nav {
@@ -436,7 +425,7 @@ main:focus {
 
 .service {
   display: grid;
-  grid-template-columns: minmax(0, 4fr) minmax(0, 5.5fr) minmax(0, 2.5fr);
+  grid-template-columns: 1fr 2.5fr 1fr;
   gap: clamp(24px, 4vw, 56px);
   padding: 30px 0;
   border-bottom: 1px solid var(--line);
@@ -460,15 +449,31 @@ main:focus {
 }
 
 .service .service__meta {
-  max-width: 32ch;
-  font-size: 0.79rem;
-  line-height: 1.5;
+  color: var(--blue);
+  font-size: 0.9rem;
+  text-align: right;
 }
 
-.services__tools {
-  margin: 26px 0 0;
+.service strong {
+  display: block;
+  font: 700 clamp(1.55rem, 2.5vw, 2.2rem)/1.15 var(--display);
+  letter-spacing: -0.035em;
+}
+
+.services__terms {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.services__terms p {
+  margin: 0;
+  max-width: 76ch;
   color: var(--muted);
-  font-size: 0.81rem;
+  font-size: 0.92rem;
 }
 
 /* Projects intro */
@@ -604,11 +609,33 @@ main:focus {
   border-bottom: 1px solid var(--line);
 }
 
+.project__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.reel img {
+  width: 30px;
+  height: 52px;
+}
+
+.project__cta.reel {
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  padding: 0 14px 0 0;
+}
+
+.reel:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .project__cta {
   display: inline-flex;
   align-items: center;
   gap: 9px;
-  margin-top: 26px;
   padding: 12px 16px;
   border: 1px solid var(--line);
   border-radius: 2px;
@@ -909,10 +936,6 @@ main:focus {
   gap: 48px;
 }
 
-.footer__brand .brand {
-  font-size: 1.2rem;
-}
-
 .footer__brand p {
   max-width: 32ch;
   margin: 12px 0 0;
@@ -975,14 +998,6 @@ main:focus {
   .project__inner {
     grid-template-columns: 1fr;
     gap: 36px;
-  }
-
-  .project__info {
-    order: 2;
-  }
-
-  .project__visual {
-    order: 1;
   }
 
   .project--reverse .project__inner {
@@ -1065,15 +1080,17 @@ main:focus {
   .service {
     grid-template-columns: 1fr;
     gap: 10px;
+    padding: 24px 0;
   }
 
   .service .service__meta {
-    max-width: 52ch;
+    text-align: left;
+    grid-row: 2;
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
   }
 
-  .service {
-    padding: 24px 0;
-  }
 }
 
 @media (max-width: 700px) {
@@ -1231,4 +1248,66 @@ main:focus {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
+}
+/* Portrait reels */
+html:has(.player[open]) {
+  overflow: hidden;
+}
+
+.player {
+  background: var(--blue-deep);
+  color: var(--paper);
+  border: 0;
+  padding: 0;
+  width: min(92vw, 460px);
+  max-height: 96dvh;
+}
+
+.player::backdrop {
+  background: rgb(5 8 26 / 86%);
+}
+
+.player__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 14px;
+}
+
+.player button {
+  display: block;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  background: transparent;
+  color: var(--yellow);
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.player :focus-visible {
+  outline-color: var(--yellow);
+  outline-offset: -4px;
+}
+
+.player video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  max-height: calc(96vh - 48px);
+  max-height: calc(96dvh - 48px);
+  background: black;
+  object-fit: contain;
+}
+
+.player video:fullscreen {
+  max-height: none;
+}
+
+.player p {
+  padding: 16px;
+}
+
+.player video[hidden] {
+  display: none;
 }

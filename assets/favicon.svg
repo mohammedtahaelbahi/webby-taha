@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#1b2fc4"/>
-  <rect x="28" y="13" width="8" height="38" fill="#f7f4ed"/>
-  <rect x="17" y="22" width="30" height="8" fill="#f7f4ed"/>
-  <circle cx="49" cy="47" r="5" fill="#f1c232"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1080" height="1080">
+<title>Webby Taha — 01-dot</title>
+<rect id="background" width="1000" height="1000" fill="#1b2fc4"/>
+<path id="double-u" fill="#f7f4ed" d="M133 291H288L341 580C347 612 382 614 390 581L456 335H569L620 578C627 611 664 611 672 577L703 447H850L808 620C765 793 551 772 511 634L501 598L487 639C435 787 227 770 197 607Z"/>
+  <circle id="period" fill="#f1c232" cx="798" cy="316" r="81"/>
 </svg>
