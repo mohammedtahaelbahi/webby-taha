@@ -22,11 +22,13 @@ Puis ouvrir <http://127.0.0.1:4173>.
 Déposer le dossier tel quel sur Vercel, Netlify ou n’importe quel hébergement statique.
 Aucune commande de build n’est nécessaire.
 
-## À vérifier après déploiement
+## Déploiement
 
-- Remplacer l’URL relative de `og:image` et `twitter:image` (`assets/og.jpg`) par son URL absolue sur le domaine final.
-- Ajouter l’URL du site dans le JSON-LD (`Person > url`) et dans `og:url`.
-- Mettre à jour le lien Instagram si le compte change.
+- Site : <https://webby-taha.vercel.app>
+- Dépôt : <https://github.com/mohammedtahaelbahi/webby-taha>
+
+Le projet Vercel est relié au dépôt : chaque push sur `main` déclenche un déploiement.
+Si le domaine change, mettre à jour les URLs absolues dans `index.html` (canonical, Open Graph, JSON-LD).
 
 ## Crédits
 
