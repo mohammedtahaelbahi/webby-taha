@@ -13,16 +13,16 @@
   <meta property="og:site_name" content="webby.taha">
   <meta property="og:url" content="https://webby-taha.vercel.app/">
   <meta property="og:title" content="Webby Taha | Sites web et applications à Fès, Maroc">
-  <meta property="og:description" content="Boutiques en ligne et applications Android. Deux démos, LUMÉVIA Beauty et IRONFUEL Nutrition, et 7anoti sur Google Play.">
-  <meta property="og:image" content="https://webby-taha.vercel.app/assets/og.jpg">
-  <meta property="og:image:alt" content="webby.taha, avec les aperçus de LUMÉVIA Beauty, 7anoti et IRONFUEL Nutrition.">
+  <meta property="og:description" content="Sites web dès 600 DH et applications mobiles sur devis. Découvrez 7anoti et deux boutiques de démonstration.">
+  <meta property="og:image" content="https://webby-taha.vercel.app/assets/og-studio.jpg">
+  <meta property="og:image:alt" content="Webby Taha à Fès, tarifs des sites web et aperçu de l’application 7anoti.">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Webby Taha | Sites web et applications à Fès, Maroc">
   <meta name="twitter:description" content="Boutiques en ligne et applications Android pour des marques marocaines.">
-  <meta name="twitter:image" content="https://webby-taha.vercel.app/assets/og.jpg">
-  <meta name="twitter:image:alt" content="webby.taha, avec les aperçus de LUMÉVIA Beauty, 7anoti et IRONFUEL Nutrition.">
+  <meta name="twitter:image" content="https://webby-taha.vercel.app/assets/og-studio.jpg">
+  <meta name="twitter:image:alt" content="Webby Taha à Fès, tarifs des sites web et aperçu de l’application 7anoti.">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="me" href="https://www.instagram.com/webby.taha/">
@@ -41,7 +41,7 @@
     "jobTitle": "Développeur web et mobile",
     "description": "Développeur web et mobile à Fès, spécialisé dans les boutiques en ligne et les applications Android pour les commerces marocains.",
     "url": "https://webby-taha.vercel.app/",
-    "image": "https://webby-taha.vercel.app/assets/og.jpg",
+    "image": "https://webby-taha.vercel.app/assets/og-studio.jpg",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Fès",
@@ -53,325 +53,156 @@
   }
   </script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">Aller au contenu</a>
-
-  <header class="site-header">
-    <div class="shell site-header__inner">
-      <a class="brand" href="#top" aria-label="webby.taha, retour en haut"><img src="assets/brand/webby-taha.svg" width="178" height="38" alt="Webby Taha"></a>
-      <nav class="nav" aria-label="Navigation principale">
-        <a href="#projets">Projets</a>
-        <a href="#services">Tarifs</a>
-        <a href="#apropos">À propos</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <a class="header__ig" href="https://www.instagram.com/webby.taha/" target="_blank" rel="noopener noreferrer">
-        Instagram <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span>
-      </a>
-    </div>
+  <header class="shell masthead">
+    <a href="#top" class="brand"><img src="assets/brand/webby-taha-blue.svg" width="178" height="38" alt="Webby Taha"></a>
+    <nav aria-label="Navigation principale">
+      <a href="#projets">Projets</a>
+      <a href="#services">Tarifs</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="button" href="https://www.instagram.com/webby.taha/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a>
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero" id="top" aria-labelledby="hero-title">
+    <section class="shell intro" aria-labelledby="hero-title">
+      <div>
+        <p>Studio web et mobile · Fès, Maroc</p>
+        <h1 id="hero-title">Sites web et applications<br> pour votre commerce.</h1>
+      </div>
+      <div class="rates">
+        <a href="#starter">Site avec WhatsApp <span>dès <strong>600 DH</strong></span></a>
+        <a href="#business">Site avec gestion de stock <span>dès <strong>1 200 DH</strong></span></a>
+        <a href="#services" class="link">Comparer les offres <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="shell projects" id="projets" aria-label="Projets">
+      <h2 class="sr-only">Projets</h2>
+
+        <article class="project featured" id="app-7anoti" aria-labelledby="7anoti-title">
+          <a class="reel" href="assets/reels/7anoti.mp4" data-title="7anoti" data-poster="assets/reels/7anoti.webp" aria-label="Voir la vidéo de 7anoti, 20 secondes">
+            <span class="art">
+              <img src="assets/showcase/7anoti.webp" alt="">
+            </span>
+            <span class="canvas">
+              <span class="screens">
+                <img src="assets/showcase/categories.webp" width="640" height="1321" alt="Rayons de l’épicerie">
+                <img src="assets/showcase/home.webp" width="640" height="1321" alt="Accueil de 7anoti en arabe" fetchpriority="high">
+                <img src="assets/showcase/cart.webp" width="640" height="1321" alt="Panier et total de la commande">
+              </span>
+            </span>
+            <span class="play"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path fill="currentColor" d="M1 1L11 7 1 13Z"/></svg> <span class="play-label">Voir la vidéo</span> <span class="duration">20 s</span></span>
+          </a>
+          <div class="caption">
+            <div>
+              <p class="type">Application Android publiée</p>
+              <h3 id="7anoti-title">7anoti</h3>
+            </div>
+            <p>Les clients de cette épicerie à Fès parcourent les rayons en arabe, composent leur panier et voient les frais de livraison avant de commander.</p>
+            <a class="link" href="https://play.google.com/store/apps/details?id=ma.hanoti.store" target="_blank" rel="noopener noreferrer">Voir sur Google Play <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+
+        <article class="project lumevia" id="lumevia" aria-labelledby="lumevia-title">
+          <a class="reel" href="assets/reels/lumevia.mp4" data-title="LUMÉVIA Beauty" data-poster="assets/reels/lumevia.webp" aria-label="Voir la vidéo de LUMÉVIA Beauty, 20 secondes">
+            <span class="art">
+              <img src="assets/showcase/lumevia.webp" alt="" loading="lazy">
+            </span>
+            <span class="canvas">
+              <img class="desktop" src="assets/work/lumevia-desktop.webp" width="1440" height="900" alt="Page d’accueil de LUMÉVIA Beauty" loading="lazy">
+            </span>
+            <span class="play"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path fill="currentColor" d="M1 1L11 7 1 13Z"/></svg> <span class="play-label">Voir la vidéo</span> <span class="duration">20 s</span></span>
+          </a>
+          <div class="caption">
+            <div>
+              <p class="type">Boutique de démonstration</p>
+              <h3 id="lumevia-title">LUMÉVIA Beauty</h3>
+            </div>
+            <p>Bijoux et soins du hammam marocain. La boutique met les collections en valeur et permet de simuler une commande sur WhatsApp.</p>
+            <a class="link" href="https://lumevia-beauty-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Explorer la démo <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+
+        <article class="project ironfuel" id="ironfuel" aria-labelledby="ironfuel-title">
+          <a class="reel" href="assets/reels/ironfuel.mp4" data-title="IRONFUEL Nutrition" data-poster="assets/reels/ironfuel.webp" aria-label="Voir la vidéo de IRONFUEL Nutrition, 20 secondes">
+            <span class="art">
+              <img src="assets/showcase/ironfuel.webp" alt="" loading="lazy">
+            </span>
+            <span class="canvas">
+              <img class="desktop" src="assets/work/ironfuel-desktop.webp" width="1440" height="900" alt="Page d’accueil de IRONFUEL Nutrition" loading="lazy">
+            </span>
+            <span class="play"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path fill="currentColor" d="M1 1L11 7 1 13Z"/></svg> <span class="play-label">Voir la vidéo</span> <span class="duration">20 s</span></span>
+          </a>
+          <div class="caption">
+            <div>
+              <p class="type">Boutique de démonstration</p>
+              <h3 id="ironfuel-title">IRONFUEL Nutrition</h3>
+            </div>
+            <p>Un catalogue de nutrition sportive où les visiteurs filtrent les produits par objectif, choisissent un format et simulent une commande WhatsApp.</p>
+            <a class="link" href="https://ironfuel-demo-ashy.vercel.app/" target="_blank" rel="noopener noreferrer">Explorer la démo <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a>
+          </div>
+        </article>
+
+    </section>
+
+    <section class="shell section" id="services" aria-labelledby="services-title">
+      <div class="heading">
+        <h2 id="services-title">Offres et tarifs</h2>
+        <p>Votre catalogue change peu ? Starter suffit. Pour modifier vos prix et vos stocks vous-même, choisissez Business.</p>
+      </div>
+      <article class="offer" id="starter">
+        <h3>Starter</h3>
+        <p>Un catalogue statique personnalisé, adapté au téléphone et à l’ordinateur. Vous recevez les commandes sur WhatsApp. Le domaine est inclus la première année selon sa disponibilité et son coût.</p>
+        <p class="price">À partir de <strong>600 DH</strong></p>
+      </article>
+      <article class="offer" id="business">
+        <h3>Business</h3>
+        <p>Un catalogue dynamique avec un tableau de bord sécurisé pour gérer vos produits, prix, images, catégories et stocks en toute autonomie.</p>
+        <p class="price">À partir de <strong>1 200 DH</strong></p>
+      </article>
+      <article class="offer">
+        <h3>Sur mesure</h3>
+        <p>Sites avancés, applications mobiles et outils métier adaptés à votre activité, comme un espace revendeur ou un système de suivi des commandes.</p>
+        <p class="price"><strong>Sur devis</strong></p>
+      </article>
+      <div class="terms">
+        <p>Ces prix couvrent la création. Le devis précise les frais récurrents à prévoir pour le renouvellement du domaine et, selon le projet, l’hébergement, la base de données et le stockage. La maintenance est facultative et chiffrée séparément.</p>
+        <a href="#contact" class="button">Demander un devis <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section id="apropos" class="shell section" aria-labelledby="about-title">
+      <div class="heading">
+        <h2 id="about-title">Travailler avec moi</h2>
+        <p>Je suis Taha, développeur à Fès. Du premier échange à la mise en ligne, vous travaillez directement avec moi, en français ou en arabe.</p>
+      </div>
+      <ol>
+        <li><h3>Le premier échange</h3><p>Vous me montrez vos produits et m’expliquez comment vos clients commandent. On fixe le périmètre et le budget.</p></li>
+        <li><h3>La création</h3><p>Je compose les pages avec vos photos et vos textes. Vous testez le parcours sur votre téléphone et on ajuste ensemble.</p></li>
+        <li><h3>La mise en ligne</h3><p>Je configure le domaine et l’hébergement, puis je vous remets les accès et vous montre comment utiliser votre site.</p></li>
+      </ol>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
       <div class="shell">
-        <p class="hero__meta">Taha, développeur web et mobile à Fès.</p>
-        <h1 class="hero__title" id="hero-title">
-          Je construis des sites
-          <br>et des applis qui font
-          <br>tourner <span class="hero__accent">de vraies boutiques.</span>
-        </h1>
-
-        <div class="hero__foot">
-          <p class="hero__intro">Votre catalogue en ligne dès 600 DH. Vos clients consultent les prix sur leur téléphone et vous envoient leur commande sur WhatsApp.</p>
-          <div class="hero__actions">
-            <a class="btn btn--yellow" href="#services">Voir les tarifs</a>
-            <a class="hero__link" href="#projets">Découvrir les projets</a>
-          </div>
-        </div>
-
-        <div class="shelf">
-          <a class="shelf__item" href="#lumevia">
-            <span class="phone">
-              <img src="assets/work/lumevia-mobile.webp" width="390" height="844" alt="Page d’accueil mobile de LUMÉVIA Beauty, avec un collier de perles et les offres de soins bio." fetchpriority="high">
-            </span>
-            <span class="shelf__caption">
-              <span class="shelf__name">LUMÉVIA Beauty</span>
-              <span class="shelf__cat">Boutique démo</span>
-            </span>
-          </a>
-          <a class="shelf__item" href="#app-7anoti">
-            <span class="phone">
-              <img src="assets/app/7anoti-home.webp" width="540" height="960" alt="Écran d’accueil de l’application 7anoti, avec la recherche et les rayons d’épicerie." fetchpriority="high">
-            </span>
-            <span class="shelf__caption">
-              <span class="shelf__name">7anoti</span>
-              <span class="shelf__cat">Publiée sur Google Play</span>
-            </span>
-          </a>
-          <a class="shelf__item" href="#ironfuel">
-            <span class="phone">
-              <img src="assets/work/ironfuel-mobile.webp" width="390" height="844" alt="Page d’accueil mobile d’IRONFUEL Nutrition, avec la boutique et la commande WhatsApp." fetchpriority="high">
-            </span>
-            <span class="shelf__caption">
-              <span class="shelf__name">IRONFUEL Nutrition</span>
-              <span class="shelf__cat">Boutique démo</span>
-            </span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="services" id="services" aria-labelledby="services-title">
-      <div class="shell">
-        <div class="section-head">
-          <h2 id="services-title">Offres et tarifs</h2>
-          <p>Vos produits changent rarement ? Starter suffit pour présenter votre catalogue. Avec Business, vous modifiez vos prix et vos stocks vous-même.</p>
-        </div>
-
-        <ul class="services__list">
-          <li class="service">
-            <h3>Starter</h3>
-            <p>Un catalogue statique personnalisé, adapté au téléphone et à l’ordinateur. Les commandes arrivent sur WhatsApp. Le nom de domaine est inclus la première année selon sa disponibilité et son coût.</p>
-            <p class="service__meta">À partir de <strong>600 DH</strong></p>
-          </li>
-          <li class="service">
-            <h3>Business</h3>
-            <p>Un catalogue dynamique avec un tableau de bord sécurisé. Ajoutez des produits et gérez les prix, les images, les catégories et les stocks sans passer par un développeur.</p>
-            <p class="service__meta">À partir de <strong>1 200 DH</strong></p>
-          </li>
-          <li class="service">
-            <h3>Sur mesure</h3>
-            <p>Sites avancés, applications mobiles et outils métier adaptés à votre activité, comme un espace revendeur ou une interface de suivi des commandes.</p>
-            <p class="service__meta"><strong>Sur devis</strong></p>
-          </li>
-        </ul>
-
-        <div class="services__terms">
-          <p>Ces tarifs couvrent la création. Le renouvellement annuel du domaine est à prévoir. Selon le projet, l’hébergement, la base de données et le stockage peuvent entraîner des frais récurrents. Le devis précise ces coûts avant le démarrage. La maintenance est facultative et chiffrée séparément.</p>
-          <a class="btn btn--yellow" href="#contact">Demander un devis</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="projects" id="projets" aria-labelledby="projects-title">
-      <div class="shell projects__intro">
-        <h2 id="projects-title">Projets</h2>
-        <p>Deux boutiques de démonstration et une application publiée sur Google Play.</p>
-      </div>
-
-      <article class="project project--lumevia" id="lumevia" aria-labelledby="lumevia-title">
-        <div class="shell project__inner">
-          <div class="project__info">
-            <p class="project__tag">Projet de démonstration</p>
-            <h3 id="lumevia-title">LUMÉVIA Beauty</h3>
-            <p class="project__desc">Une boutique de bijoux dorés et de soins du hammam marocain. Les visiteurs explorent les collections, comparent les prix en dirhams et composent leur panier.</p>
-            <ul class="project__points">
-              <li>Catalogue de bijoux et de soins bio</li>
-              <li>Panier et commande WhatsApp simulée</li>
-              <li>Projet de démonstration, aucune vente réelle</li>
-            </ul>
-            <div class="project__actions">
-              <a class="project__cta reel" href="assets/reels/lumevia.mp4" data-title="LUMÉVIA Beauty">
-                <img src="assets/reels/lumevia.webp" width="36" height="64" loading="lazy" alt="">
-                <span aria-hidden="true">▶</span> Voir la vidéo <span class="sr-only">de LUMÉVIA Beauty</span> · 20 s
-              </a>
-              <a class="project__cta" href="https://lumevia-beauty-demo.vercel.app/" target="_blank" rel="noopener noreferrer">
-                Voir la démo <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span>
-              </a>
-            </div>
-            <p class="project__stack">Boutique démo · Next.js, Tailwind CSS, commande WhatsApp.</p>
-          </div>
-          <figure class="project__visual">
-            <div class="browser">
-              <div class="browser__bar">
-                <span class="browser__url">lumevia-beauty-demo.vercel.app</span>
-              </div>
-              <img src="assets/work/lumevia-desktop.webp" width="1440" height="900" loading="lazy" alt="Accueil de LUMÉVIA Beauty avec un collier de perles et les offres de bijoux et de soins bio.">
-            </div>
-          </figure>
-        </div>
-      </article>
-
-      <article class="project project--ironfuel project--reverse" id="ironfuel" aria-labelledby="ironfuel-title">
-        <div class="shell project__inner">
-          <div class="project__info">
-            <p class="project__tag">Projet de démonstration</p>
-            <h3 id="ironfuel-title">IRONFUEL Nutrition</h3>
-            <p class="project__desc">Une boutique de nutrition sportive où les visiteurs choisissent leurs compléments et accessoires selon leur objectif et leur budget.</p>
-            <ul class="project__points">
-              <li>Catalogue par catégories et objectifs</li>
-              <li>Fiches produits avec prix en dirhams</li>
-              <li>Commande WhatsApp simulée, aucune vente réelle</li>
-            </ul>
-            <div class="project__actions">
-              <a class="project__cta reel" href="assets/reels/ironfuel.mp4" data-title="IRONFUEL Nutrition">
-                <img src="assets/reels/ironfuel.webp" width="36" height="64" loading="lazy" alt="">
-                <span aria-hidden="true">▶</span> Voir la vidéo <span class="sr-only">de IRONFUEL Nutrition</span> · 20 s
-              </a>
-              <a class="project__cta" href="https://ironfuel-demo-ashy.vercel.app/" target="_blank" rel="noopener noreferrer">
-                Voir la démo <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span>
-              </a>
-            </div>
-            <p class="project__stack">Boutique démo · Next.js, Tailwind CSS, commande WhatsApp.</p>
-          </div>
-          <figure class="project__visual">
-            <div class="browser browser--dark">
-              <div class="browser__bar">
-                <span class="browser__url">ironfuel-demo-ashy.vercel.app</span>
-              </div>
-              <img src="assets/work/ironfuel-desktop.webp" width="1440" height="900" loading="lazy" alt="Accueil d’IRONFUEL Nutrition : protéines, créatine et compléments avec prix en dirhams.">
-            </div>
-          </figure>
-        </div>
-      </article>
-
-      <article class="project project--7anoti" id="app-7anoti" aria-labelledby="7anoti-title">
-        <div class="shell project__inner">
-          <div class="project__info">
-            <p class="project__tag">Application publiée</p>
-            <h3 id="7anoti-title">7anoti</h3>
-            <p class="project__desc">L’épicerie de quartier dans le téléphone. Les clients parcourent les rayons, remplissent leur panier et envoient leur commande. L’application calcule la livraison à Fès et confirme la commande sur WhatsApp.</p>
-            <ul class="project__points">
-              <li>Catalogue par rayons et marques</li>
-              <li>Panier et livraison calculée à Fès</li>
-              <li>Commande confirmée sur WhatsApp</li>
-              <li>Disponible sur Google Play</li>
-            </ul>
-            <div class="project__actions">
-              <a class="project__cta reel" href="assets/reels/7anoti.mp4" data-title="7anoti">
-                <img src="assets/reels/7anoti.webp" width="36" height="64" loading="lazy" alt="">
-                <span aria-hidden="true">▶</span> Voir la vidéo <span class="sr-only">de 7anoti</span> · 20 s
-              </a>
-              <a class="project__cta" href="https://play.google.com/store/apps/details?id=ma.hanoti.store" target="_blank" rel="noopener noreferrer">
-                <img class="project__cta-icon" src="assets/app/7anoti-icon.webp" width="22" height="22" alt="">
-                Voir sur Google Play <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span>
-              </a>
-            </div>
-            <p class="project__stack">Application Android · Flutter, Supabase, Next.js pour l’administration.</p>
-          </div>
-          <div class="project__visual">
-            <div class="phone-row" role="group" aria-label="Captures d’écran de l’application 7anoti" tabindex="0">
-              <figure class="phone-card">
-                <span class="phone">
-                  <img src="assets/app/7anoti-home.webp" width="540" height="960" loading="lazy" alt="Écran d’accueil de 7anoti avec la recherche, les promotions et les rayons.">
-                </span>
-                <figcaption>Accueil</figcaption>
-              </figure>
-              <figure class="phone-card">
-                <span class="phone">
-                  <img src="assets/app/7anoti-catalogue.webp" width="540" height="960" loading="lazy" alt="Rayon STAR de 7anoti : produits, prix et bouton d’ajout au panier.">
-                </span>
-                <figcaption>Catalogue</figcaption>
-              </figure>
-              <figure class="phone-card">
-                <span class="phone">
-                  <img src="assets/app/7anoti-cart.webp" width="540" height="960" loading="lazy" alt="Panier de 7anoti : quantités, livraison et total en dirhams.">
-                </span>
-                <figcaption>Panier</figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section class="about" id="apropos" aria-labelledby="about-title">
-      <div class="shell about__grid">
         <div>
-          <h2 id="about-title">Une personne,<br>pas une agence.</h2>
+          <h2 id="contact-title">Parlons de votre projet.</h2>
+          <p>Que vendez-vous et comment vos clients commandent-ils aujourd’hui ? Envoyez-moi quelques mots sur Instagram pour commencer.</p>
         </div>
-        <div class="about__body">
-          <p class="about__lead">Je m’appelle Taha. À Fès, je crée des sites et des applications pour les commerçants et les marques au Maroc.</p>
-          <p>Vous parlez directement à la personne qui dessine, code et met en ligne. Pas d’intermédiaire, pas de jargon, et un projet qui vous appartient une fois livré.</p>
-          <a href="#contact">Discuter de votre projet sur Instagram</a>
-
-          <dl class="facts">
-            <div>
-              <dt>Basé à</dt>
-              <dd>Fès, Maroc</dd>
-            </div>
-            <div>
-              <dt>Langues</dt>
-              <dd>Français, arabe</dd>
-            </div>
-            <div>
-              <dt>Instagram</dt>
-              <dd><a href="https://www.instagram.com/webby.taha/" target="_blank" rel="noopener noreferrer">@webby.taha <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a></dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <section class="process" aria-labelledby="process-title">
-      <div class="shell">
-        <div class="section-head">
-          <h2 id="process-title">Comment ça se passe</h2>
-          <p>Trois étapes, du premier message à la mise en ligne.</p>
-        </div>
-
-        <ol class="steps">
-          <li>
-            <span class="step__num" aria-hidden="true">1</span>
-            <h3>On cadre le projet.</h3>
-            <p>Vos produits, vos clients, votre façon de livrer. On décide ce que le site doit faire avant de décider à quoi il ressemble.</p>
-          </li>
-          <li>
-            <span class="step__num" aria-hidden="true">2</span>
-            <h3>Je construis.</h3>
-            <p>Design, textes, photos et code. Je vous montre l’avancement et on ajuste ensemble.</p>
-          </li>
-          <li>
-            <span class="step__num" aria-hidden="true">3</span>
-            <h3>On met en ligne.</h3>
-            <p>Domaine, hébergement, comptes. Le site vous appartient et je reste joignable pour la suite.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="shell contact__grid">
-        <h2 id="contact-title">Parlons de<br>votre projet&nbsp;?</h2>
-        <div class="contact__side">
-          <p>Envoyez-moi un message sur Instagram pour demander un devis ou choisir entre Starter et Business.</p>
-          <a class="btn btn--yellow" href="https://www.instagram.com/webby.taha/" target="_blank" rel="noopener noreferrer">Écrire à @webby.taha<span class="sr-only"> (nouvel onglet)</span></a>
-          <p class="contact__note">En français ou en arabe, indiquez votre activité et le nombre approximatif de produits.</p>
-          <a class="contact__play" href="https://play.google.com/store/apps/details?id=ma.hanoti.store" target="_blank" rel="noopener noreferrer">7anoti sur Google Play <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a>
-        </div>
+        <a class="button" href="https://www.instagram.com/webby.taha/" target="_blank" rel="noopener noreferrer">Écrire à @webby.taha <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="shell">
-      <div class="footer__top">
-        <div class="footer__brand">
-          <a class="brand" href="#top" aria-label="webby.taha, retour en haut"><img src="assets/brand/webby-taha.svg" width="178" height="38" alt="Webby Taha"></a>
-          <p>Sites et applications pour les commerces, à Fès et ailleurs.</p>
-        </div>
-        <nav class="footer__nav" aria-label="Navigation de pied de page">
-          <p class="footer__label">Page</p>
-          <ul>
-            <li><a href="#projets">Projets</a></li>
-            <li><a href="#services">Tarifs</a></li>
-            <li><a href="#apropos">À propos</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
-        <div class="footer__nav">
-          <p class="footer__label">Ailleurs</p>
-          <ul>
-            <li><a href="https://www.instagram.com/webby.taha/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=ma.hanoti.store" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <span>© 2026 webby.taha</span>
-        <span>Conçu et codé à Fès.</span>
-      </div>
-    </div>
+  <footer class="shell">
+    <a href="#top" class="brand"><img src="assets/brand/webby-taha-blue.svg" width="178" height="38" alt="Webby Taha"></a>
+    <small>© 2026 Webby Taha · Fès, Maroc</small>
+    <a href="#top">Haut de page ↑</a>
   </footer>
 
   <dialog class="player" aria-labelledby="player-title">

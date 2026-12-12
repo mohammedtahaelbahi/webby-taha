@@ -10,7 +10,7 @@ if (dialog.showModal) {
       event.preventDefault();
       dialog.querySelector('strong').textContent = link.dataset.title;
       video.setAttribute('aria-label', 'Présentation de ' + link.dataset.title);
-      video.poster = link.querySelector('img').src;
+      video.poster = link.dataset.poster;
       video.hidden = false;
       errorMessage.hidden = true;
       errorMessage.querySelector('a').href = link.href;

@@ -34,3 +34,15 @@ Portfolio statique de Taha El Bahi à Fès. Le livrable de production est compos
   Copies web H.264/AAC 720 × 1280, index en tête, affiches WebP à 4,5 secondes.
 - Les tarifs sont des prix de départ. Les frais récurrents et les conditions du domaine
   doivent être précisés dans le devis. Le seul canal de contact publié est Instagram.
+
+## Présentation du studio
+
+La version éditoriale utilise la variante officielle bleue du logo sur ivoire.
+Chaque lien de présentation juxtapose un extrait fixe du film et l’interface réelle.
+Les images de `assets/showcase/` sont tirées des vidéos et des captures préparées
+dans `public/7anoti-v2/` du projet des reels. Les vidéos originales restent inchangées.
+Le lecteur charge l’affiche verticale indiquée par `data-poster` à l’ouverture.
+Le lien Google Play figure uniquement dans la présentation de 7anoti.
+
+Lors d’un changement tarifaire, vérifier l’introduction, les offres, les métadonnées
+et l’image de partage `assets/og-studio.jpg` (1200 × 630).
