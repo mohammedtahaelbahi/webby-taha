@@ -32,6 +32,7 @@ Si le domaine change, mettre à jour les URLs absolues dans `index.html` (canoni
 
 ## Crédits
 
-Captures de Loviniya Beauty et PROPROTEIN réalisées sur les sites en ligne.
+Captures de LUMÉVIA Beauty et IRONFUEL Nutrition réalisées sur les sites de démonstration.
+LUMÉVIA Beauty et IRONFUEL Nutrition sont des projets de démonstration ; 7anoti est publiée sur Google Play.
 Captures et icône de 7anoti issues de la fiche Google Play.
 Polices : Bricolage Grotesque, Instrument Sans et DM Mono (licence OFL, voir `assets/fonts/OFL.txt`).

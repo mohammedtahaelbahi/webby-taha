@@ -123,13 +123,13 @@ h3 {
 .hero :focus-visible,
 .contact :focus-visible,
 .footer :focus-visible,
-.project--proprotein :focus-visible,
+.project--ironfuel :focus-visible,
 .project--7anoti :focus-visible {
   outline-color: var(--yellow);
 }
 
-.project--loviniya :focus-visible {
-  outline-color: var(--blue);
+.project--lumevia :focus-visible {
+  outline-color: #4a3a31;
 }
 
 .sr-only {
@@ -510,21 +510,21 @@ main:focus {
   color: var(--paper);
 }
 
-.project--loviniya {
-  --muted: rgba(23, 21, 18, 0.68);
-  --line: rgba(23, 21, 18, 0.22);
-  --btn-bg: #171512;
-  --btn-fg: var(--paper);
-  background: #e8dfd3;
-  color: #171512;
+.project--lumevia {
+  --muted: rgba(74, 58, 49, 0.82);
+  --line: rgba(74, 58, 49, 0.24);
+  --btn-bg: #4a3a31;
+  --btn-fg: #faf9f7;
+  background: #eddbc9;
+  color: #4a3a31;
 }
 
-.project--proprotein {
-  --muted: rgba(247, 244, 237, 0.7);
-  --line: rgba(247, 244, 237, 0.25);
-  --btn-bg: var(--paper);
-  --btn-fg: #0c2236;
-  background: #0c2236;
+.project--ironfuel {
+  --muted: rgba(248, 249, 250, 0.72);
+  --line: rgba(248, 249, 250, 0.24);
+  --btn-bg: #fbb915;
+  --btn-fg: #011b2f;
+  background: #011b2f;
 }
 
 .project--7anoti {
@@ -554,6 +554,19 @@ main:focus {
 .project--reverse .project__visual {
   grid-column: 1;
   grid-row: 1;
+}
+
+.project__tag {
+  display: inline-block;
+  margin: 0 0 16px;
+  padding: 5px 9px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-transform: uppercase;
 }
 
 .project h3 {
@@ -661,8 +674,12 @@ main:focus {
   object-position: top center;
 }
 
+.project--lumevia .browser__bar {
+  background: #faf9f7;
+}
+
 .browser--dark {
-  background: #0a1c2c;
+  background: #011b2f;
 }
 
 .browser--dark .browser__bar {
