@@ -1,0 +1,81 @@
+{
+  "currency": "MAD",
+  "currencyLabel": "DH",
+  "siteUrl": "https://webby-taha.vercel.app/",
+  "meta": {
+    "description": "Sites web statiques interactifs à partir de {staticPrice}, sites dynamiques avec admin à partir de {dynamicPrice}. Sur mesure et applications sur devis à Fès.",
+    "imageAlt": "Webby Taha à Fès, offres de sites web à partir de {staticPrice} et aperçu de l’application 7anoti."
+  },
+  "hero": {
+    "compareLabel": "Comparer les offres",
+    "rates": [
+      { "tier": "static", "name": "Site statique interactif" },
+      { "tier": "dynamic", "name": "Site dynamique avec admin" },
+      { "tier": "custom", "name": "Solutions sur mesure" }
+    ]
+  },
+  "section": {
+    "title": "Offres et tarifs",
+    "intro": "Votre catalogue change peu ? Le site statique interactif suffit. Pour modifier vos prix et vos stocks vous-même, choisissez le site dynamique avec tableau de bord.",
+    "tiers": [
+      {
+        "id": "static",
+        "anchor": "starter",
+        "kicker": "Site vitrine ou catalogue",
+        "name": "Site web statique interactif",
+        "description": "Un site moderne et responsive, animé et connecté à WhatsApp. Vos clients consultent vos produits et préparent leur commande depuis leur téléphone.",
+        "price": {
+          "type": "from",
+          "amount": 1500,
+          "label": "À partir de"
+        },
+        "features": [
+          "Design moderne et responsive",
+          "Interactions et animations",
+          "Intégration WhatsApp",
+          "Sans tableau de bord admin"
+        ]
+      },
+      {
+        "id": "dynamic",
+        "anchor": "business",
+        "kicker": "Contenu géré par vous",
+        "name": "Site web dynamique",
+        "description": "Un site piloté par une base de données, avec un tableau de bord sécurisé pour gérer vos contenus, produits, prix, images, catégories et stocks en autonomie.",
+        "price": {
+          "type": "from",
+          "amount": 3000,
+          "label": "À partir de"
+        },
+        "features": [
+          "Design responsive sur mesure",
+          "Tableau de bord admin",
+          "Gestion dynamique du contenu",
+          "Base de données selon vos besoins"
+        ]
+      },
+      {
+        "id": "custom",
+        "anchor": "sur-mesure",
+        "kicker": "Projet spécifique",
+        "name": "Solutions sur mesure",
+        "description": "Des sites avancés, des plateformes e-commerce, des applications web et mobiles ou des outils métier construits autour de vos processus.",
+        "price": {
+          "type": "quote",
+          "display": "Sur devis"
+        },
+        "features": [
+          "Sites avancés",
+          "Plateformes e-commerce",
+          "Applications web et mobiles",
+          "Systèmes de gestion métier"
+        ]
+      }
+    ],
+    "terms": "Les prix affichés sont des prix de départ. Le devis précise les frais récurrents à prévoir pour le renouvellement du domaine et, selon le projet, l’hébergement, la base de données et le stockage. La maintenance est facultative et chiffrée séparément.",
+    "cta": {
+      "label": "Demander un devis",
+      "href": "#contact"
+    }
+  }
+}

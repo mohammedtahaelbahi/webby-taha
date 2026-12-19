@@ -2,11 +2,14 @@
 
 Portfolio statique de Taha El Bahi à Fès. Le livrable de production est composé de
 `index.html`, `styles.css`, `player.js` et `assets/`. Aucune compilation ni dépendance à installer.
+Les tarifs sont centralisés dans `pricing.json` et injectés dans `index.html` par
+`node scripts/pricing.mjs`.
 
 ## Vérification et publication
 
 1. Lancer `python3 -m http.server 4173 --bind 127.0.0.1` et ouvrir <http://127.0.0.1:4173/>.
-2. Vérifier les tarifs, les liens Instagram et les trois projets sur téléphone et ordinateur.
+2. Lancer `node scripts/pricing.mjs --check`, puis vérifier les tarifs, les liens Instagram
+   et les trois projets sur téléphone et ordinateur.
    Dans l’onglet Réseau, aucun MP4 ne doit être chargé avant un clic. Tester le son,
    le déplacement dans la vidéo, le plein écran et la fermeture par Échap, clic extérieur et bouton.
    Sans JavaScript, chaque lien ouvre directement son MP4.
@@ -16,6 +19,25 @@ Portfolio statique de Taha El Bahi à Fès. Le livrable de production est compos
    vers le [dépôt](https://github.com/mohammedtahaelbahi/webby-taha).
    Cette branche déclenche la production. Vérifier ensuite <https://webby-taha.vercel.app/>.
    Pour revenir en arrière, restaurer le déploiement précédent dans Vercel.
+
+## Tarifs
+
+`pricing.json` est la source unique des noms d’offres, des prix, des descriptions,
+des fonctionnalités et des métadonnées de tarification. Après une modification :
+
+    node scripts/pricing.mjs
+
+La commande régénère l’introduction, les trois offres, les métadonnées et le JSON-LD
+de `index.html`. Elle refuse les anciens prix et les libellés autres que « À partir de ».
+Pour vérifier sans écrire :
+
+    node scripts/pricing.mjs --check
+
+Les prix affichés sont des prix de départ. Le devis précise les frais récurrents
+(domaine, hébergement, base de données, stockage) et la maintenance facultative.
+Le portfolio ne publie ni formulaire de devis ni modèle WhatsApp : le contact se fait
+par Instagram. L’image de partage `assets/og-studio.jpg` (1200 × 630) reprend les mêmes
+offres et doit être mise à jour si les prix changent.
 
 ## Reprise et contenus
 
@@ -32,8 +54,7 @@ Portfolio statique de Taha El Bahi à Fès. Le livrable de production est compos
   `webby-reel-02-lumevia-comastudio-subtle.mp4` (piste audio identique au MP4 récupéré),
   `webby-reel-03-ironfuel.mp4` et `webby-reel-04-7anoti-v2.mp4`.
   Copies web H.264/AAC 720 × 1280, index en tête, affiches WebP à 4,5 secondes.
-- Les tarifs sont des prix de départ. Les frais récurrents et les conditions du domaine
-  doivent être précisés dans le devis. Le seul canal de contact publié est Instagram.
+- Les tarifs sont décrits dans `pricing.json` et la section « Tarifs » ci-dessus.
 
 ## Présentation du studio
 
@@ -44,5 +65,5 @@ dans `public/7anoti-v2/` du projet des reels. Les vidéos originales restent inc
 Le lecteur charge l’affiche verticale indiquée par `data-poster` à l’ouverture.
 Le lien Google Play figure uniquement dans la présentation de 7anoti.
 
-Lors d’un changement tarifaire, vérifier l’introduction, les offres, les métadonnées
-et l’image de partage `assets/og-studio.jpg` (1200 × 630).
+Lors d’un changement tarifaire, modifier `pricing.json`, lancer `node scripts/pricing.mjs`,
+puis mettre à jour `assets/og-studio.jpg` (1200 × 630).

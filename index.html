@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Webby Taha | Sites web et applications à Fès, Maroc</title>
-  <meta name="description" content="Création de sites catalogue dès 600 DH, boutiques avec gestion de stock dès 1 200 DH et applications sur devis. Découvrez mes projets et contactez-moi à Fès.">
+  <meta name="description" content="Sites web statiques interactifs à partir de 1 500 DH, sites dynamiques avec admin à partir de 3 000 DH. Sur mesure et applications sur devis à Fès.">
   <meta name="author" content="Taha El Bahi">
   <meta name="theme-color" content="#1b2fc4">
   <meta name="color-scheme" content="light">
@@ -13,16 +13,16 @@
   <meta property="og:site_name" content="webby.taha">
   <meta property="og:url" content="https://webby-taha.vercel.app/">
   <meta property="og:title" content="Webby Taha | Sites web et applications à Fès, Maroc">
-  <meta property="og:description" content="Sites web dès 600 DH et applications mobiles sur devis. Découvrez 7anoti et deux boutiques de démonstration.">
+  <meta property="og:description" content="Sites web statiques interactifs à partir de 1 500 DH, sites dynamiques avec admin à partir de 3 000 DH. Sur mesure et applications sur devis à Fès.">
   <meta property="og:image" content="https://webby-taha.vercel.app/assets/og-studio.jpg">
-  <meta property="og:image:alt" content="Webby Taha à Fès, tarifs des sites web et aperçu de l’application 7anoti.">
+  <meta property="og:image:alt" content="Webby Taha à Fès, offres de sites web à partir de 1 500 DH et aperçu de l’application 7anoti.">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Webby Taha | Sites web et applications à Fès, Maroc">
-  <meta name="twitter:description" content="Boutiques en ligne et applications Android pour des marques marocaines.">
+  <meta name="twitter:description" content="Sites web statiques interactifs à partir de 1 500 DH, sites dynamiques avec admin à partir de 3 000 DH. Sur mesure et applications sur devis à Fès.">
   <meta name="twitter:image" content="https://webby-taha.vercel.app/assets/og-studio.jpg">
-  <meta name="twitter:image:alt" content="Webby Taha à Fès, tarifs des sites web et aperçu de l’application 7anoti.">
+  <meta name="twitter:image:alt" content="Webby Taha à Fès, offres de sites web à partir de 1 500 DH et aperçu de l’application 7anoti.">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="me" href="https://www.instagram.com/webby.taha/">
@@ -49,6 +49,36 @@
     },
     "sameAs": [
       "https://www.instagram.com/webby.taha/"
+    ],
+    "makesOffer": [
+      {
+        "@type": "Offer",
+        "name": "Site web statique interactif",
+        "description": "Un site moderne et responsive, animé et connecté à WhatsApp. Vos clients consultent vos produits et préparent leur commande depuis leur téléphone.",
+        "url": "https://webby-taha.vercel.app/#starter",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "MAD",
+          "minPrice": "1500"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Site web dynamique",
+        "description": "Un site piloté par une base de données, avec un tableau de bord sécurisé pour gérer vos contenus, produits, prix, images, catégories et stocks en autonomie.",
+        "url": "https://webby-taha.vercel.app/#business",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "priceCurrency": "MAD",
+          "minPrice": "3000"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Solutions sur mesure",
+        "description": "Des sites avancés, des plateformes e-commerce, des applications web et mobiles ou des outils métier construits autour de vos processus.",
+        "url": "https://webby-taha.vercel.app/#sur-mesure"
+      }
     ]
   }
   </script>
@@ -73,9 +103,12 @@
         <h1 id="hero-title">Sites web et applications<br> pour votre commerce.</h1>
       </div>
       <div class="rates">
-        <a href="#starter">Site avec WhatsApp <span>dès <strong>600 DH</strong></span></a>
-        <a href="#business">Site avec gestion de stock <span>dès <strong>1 200 DH</strong></span></a>
+        <!-- pricing:hero:start -->
+        <a href="#starter">Site statique interactif <span>À partir de <strong>1 500 DH</strong></span></a>
+        <a href="#business">Site dynamique avec admin <span>À partir de <strong>3 000 DH</strong></span></a>
+        <a href="#sur-mesure">Solutions sur mesure <span><strong>Sur devis</strong></span></a>
         <a href="#services" class="link">Comparer les offres <span aria-hidden="true">↓</span></a>
+        <!-- pricing:hero:end -->
       </div>
     </section>
 
@@ -151,29 +184,72 @@
     </section>
 
     <section class="shell section" id="services" aria-labelledby="services-title">
+      <!-- pricing:offers:start -->
       <div class="heading">
         <h2 id="services-title">Offres et tarifs</h2>
-        <p>Votre catalogue change peu ? Starter suffit. Pour modifier vos prix et vos stocks vous-même, choisissez Business.</p>
+        <p>Votre catalogue change peu ? Le site statique interactif suffit. Pour modifier vos prix et vos stocks vous-même, choisissez le site dynamique avec tableau de bord.</p>
       </div>
-      <article class="offer" id="starter">
-        <h3>Starter</h3>
-        <p>Un catalogue statique personnalisé, adapté au téléphone et à l’ordinateur. Vous recevez les commandes sur WhatsApp. Le domaine est inclus la première année selon sa disponibilité et son coût.</p>
-        <p class="price">À partir de <strong>600 DH</strong></p>
+      <article class="offer" id="starter" data-tier="static">
+        <div class="offer__title">
+          <p class="type">Site vitrine ou catalogue</p>
+          <h3>Site web statique interactif</h3>
+        </div>
+        <div class="offer__body">
+          <p>Un site moderne et responsive, animé et connecté à WhatsApp. Vos clients consultent vos produits et préparent leur commande depuis leur téléphone.</p>
+          <ul class="offer__features">
+            <li>Design moderne et responsive</li>
+            <li>Interactions et animations</li>
+            <li>Intégration WhatsApp</li>
+            <li>Sans tableau de bord admin</li>
+          </ul>
+        </div>
+        <p class="price">
+          <span class="price__label">À partir de</span>
+          <strong>1 500 DH</strong>
+        </p>
       </article>
-      <article class="offer" id="business">
-        <h3>Business</h3>
-        <p>Un catalogue dynamique avec un tableau de bord sécurisé pour gérer vos produits, prix, images, catégories et stocks en toute autonomie.</p>
-        <p class="price">À partir de <strong>1 200 DH</strong></p>
+      <article class="offer" id="business" data-tier="dynamic">
+        <div class="offer__title">
+          <p class="type">Contenu géré par vous</p>
+          <h3>Site web dynamique</h3>
+        </div>
+        <div class="offer__body">
+          <p>Un site piloté par une base de données, avec un tableau de bord sécurisé pour gérer vos contenus, produits, prix, images, catégories et stocks en autonomie.</p>
+          <ul class="offer__features">
+            <li>Design responsive sur mesure</li>
+            <li>Tableau de bord admin</li>
+            <li>Gestion dynamique du contenu</li>
+            <li>Base de données selon vos besoins</li>
+          </ul>
+        </div>
+        <p class="price">
+          <span class="price__label">À partir de</span>
+          <strong>3 000 DH</strong>
+        </p>
       </article>
-      <article class="offer">
-        <h3>Sur mesure</h3>
-        <p>Sites avancés, applications mobiles et outils métier adaptés à votre activité, comme un espace revendeur ou un système de suivi des commandes.</p>
-        <p class="price"><strong>Sur devis</strong></p>
+      <article class="offer" id="sur-mesure" data-tier="custom">
+        <div class="offer__title">
+          <p class="type">Projet spécifique</p>
+          <h3>Solutions sur mesure</h3>
+        </div>
+        <div class="offer__body">
+          <p>Des sites avancés, des plateformes e-commerce, des applications web et mobiles ou des outils métier construits autour de vos processus.</p>
+          <ul class="offer__features">
+            <li>Sites avancés</li>
+            <li>Plateformes e-commerce</li>
+            <li>Applications web et mobiles</li>
+            <li>Systèmes de gestion métier</li>
+          </ul>
+        </div>
+        <p class="price">
+          <strong>Sur devis</strong>
+        </p>
       </article>
       <div class="terms">
-        <p>Ces prix couvrent la création. Le devis précise les frais récurrents à prévoir pour le renouvellement du domaine et, selon le projet, l’hébergement, la base de données et le stockage. La maintenance est facultative et chiffrée séparément.</p>
+        <p>Les prix affichés sont des prix de départ. Le devis précise les frais récurrents à prévoir pour le renouvellement du domaine et, selon le projet, l’hébergement, la base de données et le stockage. La maintenance est facultative et chiffrée séparément.</p>
         <a href="#contact" class="button">Demander un devis <span aria-hidden="true">↓</span></a>
       </div>
+      <!-- pricing:offers:end -->
     </section>
 
     <section id="apropos" class="shell section" aria-labelledby="about-title">

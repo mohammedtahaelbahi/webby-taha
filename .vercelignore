@@ -3,3 +3,5 @@
 .vercel/
 .env*
 README.md
+pricing.json
+scripts/
